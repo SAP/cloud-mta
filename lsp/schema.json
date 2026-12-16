@@ -3,7 +3,7 @@
   "$id": "http://example.com/mta.schema.json",
   "title": "com.sap.mta.mta-schema_3.3",
   "description": "MTA DESCRIPTOR SCHEMA",
-  "$comment": "Based on https://github.wdf.sap.corp/mta/spec/blob/master/schemas/v3/v3.3/mta-schema.yaml",
+  "$comment": "Based on",
   "type": "object",
   "required": [
     "_schema-version",
